@@ -1,46 +1,4 @@
 {
- "updated": "2026-11-29T20:09:33+01:00",
- "days": [
-  {
-   "date": "2026-10-03",
-   "kwh": 0.64,
-   "total_kwh": 381.93
-  },
-  {
-   "date": "2026-10-04",
-   "kwh": 0.73,
-   "total_kwh": 382.68,
-   "kwh_from_total": 0.75
-  },
-  {
-   "date": "2026-10-05",
-   "kwh": 0.71,
-   "total_kwh": 383.43,
-   "kwh_from_total": 0.75
-  },
-  {
-   "date": "2026-10-06",
-   "kwh": 0.74,
-   "total_kwh": 384.18,
-   "kwh_from_total": 0.75
-  },
-  {
-   "date": "2026-10-07",
-   "kwh": 0.69,
-   "total_kwh": 384.89,
-   "kwh_from_total": 0.71
-  },
-  {
-   "date": "2026-10-08",
-   "kwh": 0.71,
-   "total_kwh": 385.62,
-   "kwh_from_total": 0.73
-  },
-  {
-   "date": "2026-10-09",
-   "kwh": 0.64,
-   "total_kwh": 386.28,
-   "kwh_from_total": 0.66
-  }
- ]
+ "updated": "2026-12-01T01:00:35+01:00",
+ "days": []
 }
