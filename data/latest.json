@@ -1,13 +1,13 @@
 {
  "source": "EPEVER Solar Guardian (hncloud.epsolarpv.com)",
  "station": "Sasso_PoliTo",
- "updated": "2026-12-31T19:36:49+01:00",
+ "updated": "2027-01-01T01:19:04+01:00",
  "data_time": null,
  "energy": {
   "today_kwh": null,
   "today_kwh_portal": 0.0,
   "month_kwh": 0.0,
-  "year_kwh": 77.27,
+  "year_kwh": 0.0,
   "total_kwh": 386.28
  },
  "alarms": 0,
